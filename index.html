@@ -3,129 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Fixes the messed up alignment and hidden text */
+        [style*="height"] { height: auto !important; }
+        .container { margin: 0 auto !important; }
+        section { display: block !important; width: 100% !important; }
+    </style>
 </head>
 <body>
-<link
-  rel="preload"
-  as="image"
-  href="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
-/>
-<section
-  id="relume"
-  class="flex w-full items-center border-b border-border-primary bg-background-primary lg:min-h-18 lg:px-[5%]"
->
-  <div
-    class="mx-auto size-full lg:grid lg:grid-cols-[0.375fr_1fr_0.375fr] lg:items-center lg:justify-between lg:gap-4"
-  >
-    <div
-      class="flex min-h-16 items-center justify-between px-[5%] md:min-h-18 lg:min-h-full lg:px-0"
-    >
-      <a href="#"
-        ><img
-          src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
-          alt="Logo image"
-      /></a>
-      <div class="flex items-center gap-4 lg:hidden">
-        <div>
-          <button
-            class="focus-visible:ring-border-primary inline-flex gap-3 items-center justify-center whitespace-nowrap ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-border-primary bg-background-alternative text-text-alternative w-full px-4 py-1"
-            title="Contactez-nous"
-          >
-            Contactez-nous
-          </button>
-        </div>
-        <button
-          class="-mr-2 flex size-12 flex-col items-center justify-center lg:hidden"
-        >
-          <span class="my-[3px] h-0.5 w-6 bg-black"></span
-          ><span class="my-[3px] h-0.5 w-6 bg-black"></span
-          ><span class="my-[3px] h-0.5 w-6 bg-black"></span>
-        </button>
-      </div>
-    </div>
-    <div
-      class="overflow-hidden px-[5%] text-center lg:flex lg:items-center lg:justify-center lg:px-0 lg:[--height-closed:auto] lg:[--height-open:auto]"
-      style="height:var(--height-closed, 0)"
-    ></div>
-    <div class="hidden justify-self-end lg:block">
-      <button
-        class="focus-visible:ring-border-primary inline-flex gap-3 items-center justify-center whitespace-nowrap ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-border-primary bg-background-alternative text-text-alternative px-6 py-2"
-        title="Contactez-nous"
-      >
-        Contactez-nous
-      </button>
-    </div>
-  </div>
-</section>
 
-<link
-  rel="preload"
-  as="image"
-  href="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
-/>
-<section id="relume" class="relative px-[5%]">
-  <div class="container relative z-10">
-    <div
-      class="flex max-h-[60rem] min-h-svh items-center py-16 md:py-24 lg:py-28"
-    >
-      <div slotName="max-width-medium" class="max-w-md">
-        <h1
-          elementName="heading"
-          class="mb-5 text-6xl font-bold text-text-alternative md:mb-6 md:text-9xl lg:text-10xl"
-        >
-          Medium length hero heading goes here
-        </h1>
-        <p elementName="paragraph" class="text-text-alternative md:text-md">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
-          varius enim in eros elementum tristique. Duis cursus, mi quis viverra
-          ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.
-        </p>
-        <div
-          slotName="button-group"
-          elementName="button-group"
-          class="mt-6 flex flex-wrap gap-4 md:mt-8"
-        >
-          <button
-            class="focus-visible:ring-border-primary inline-flex gap-3 items-center justify-center whitespace-nowrap ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-border-primary bg-background-alternative text-text-alternative px-6 py-3"
-            elementName="button"
-            title="Button"
-          >
-            Button</button
-          ><button
-            class="focus-visible:ring-border-primary inline-flex gap-3 items-center justify-center whitespace-nowrap ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-border-alternative text-text-alternative px-6 py-3"
-            elementName="button-2"
-            title="Button"
-          >
-            Button
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="absolute inset-0 z-0">
-    <img
-      src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
-      class="size-full object-cover"
-      alt="Relume placeholder image"
-    />
-    <div class="absolute inset-0 bg-black/50"></div>
-  </div>
-</section>
-
-<link
-  rel="preload"
-  as="image"
-  href="https://d22po4pjz3o32e.cloudfront.net/placeholder-image-1.svg"
-/><link
-  rel="preload"
-  as="image"
-  href="https://d22po4pjz3o32e.cloudfront.net/placeholder-image-2.svg"
-/><link
-  rel="preload"
-  as="image"
-  href="https://d22po4pjz3o32e.cloudfront.net/placeholder-image-3.svg"
 />
 <section id="relume">
   <div class="sticky top-0">
@@ -656,5 +543,6 @@
     </div>
   </div>
 </footer>
+
 </body>
 </html>
